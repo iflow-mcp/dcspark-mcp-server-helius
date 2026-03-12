@@ -1,5 +1,5 @@
 {
-  "name": "@mcp-dockmaster/mcp-server-helius",
+  "name": "@iflow-mcp/dcspark-mcp-server-helius",
   "version": "0.1.6",
   "description": "A Model Context Protocol server example",
   "license": "MIT",
@@ -12,7 +12,7 @@
   },
   "type": "module",
   "bin": {
-    "mcp-server-helius": "build/index.js"
+    "iflow-mcp-dcspark-mcp-server-helius": "build/index.js"
   },
   "files": [
     "build"
